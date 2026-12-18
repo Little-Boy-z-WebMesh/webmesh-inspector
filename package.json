@@ -1,0 +1,42 @@
+{
+  "name": "webmesh-inspector",
+  "version": "1.0.0",
+  "description": "Inspect published agent networks, schemas, browser CORS and traces",
+  "scripts": {
+    "example": "node scripts/transit.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit",
+    "inspect": "node scripts/inspect.mjs",
+    "test": "playwright test"
+  },
+  "author": "Little-Boy-z-WebMesh",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.9",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "ajv": "^8.20.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  },
+  "repository": "github:Little-Boy-z-WebMesh/webmesh-inspector",
+  "homepage": "https://waymesh-inspector.vercel.app",
+  "exports": {
+    "./build": "./scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.16"
+  }
+}

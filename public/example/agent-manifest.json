@@ -1,0 +1,16 @@
+{
+  "brand": "City Transit",
+  "networks": [
+    {
+      "name": "metro",
+      "front_man": "desk",
+      "hocon": "./metro.json"
+    }
+  ],
+  "peer_policy": {
+    "mode": "closed"
+  },
+  "llm_router": {
+    "base_url": "https://model.example/v1"
+  }
+}

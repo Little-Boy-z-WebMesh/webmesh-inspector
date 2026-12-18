@@ -1,0 +1,61 @@
+{
+  "tools": [
+    {
+      "name": "desk",
+      "tools": ["routeAgent"],
+      "instructions": "Find public transit information",
+      "function": {
+        "description": "Public transit lookup",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "name": "routeAgent",
+      "tools": [],
+      "instructions": "Find public transit information",
+      "function": {
+        "description": "Public transit lookup",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      },
+      "waymesh_intents": ["route", "reserve"]
+    }
+  ],
+  "metadata": {
+    "waymesh": {
+      "version": 1,
+      "operations": [
+        {
+          "name": "reserve_seat",
+          "intent": "reserve",
+          "effect": "irreversible",
+          "description": "Offline schema example only",
+          "endpoint": "/transit/reserve",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "seats": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "additionalProperties": false,
+            "required": ["seats"]
+          },
+          "outputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  }
+}

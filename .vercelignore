@@ -1,0 +1,11 @@
+node_modules
+test-results
+playwright-report
+dist
+.tmp
+.github
+.env*
+*.log
+*.tgz
+docs
+tests
