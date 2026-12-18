@@ -31,6 +31,8 @@ export async function buildInspector(out = "dist", config = {}) {
     outfile: join(dest, "runtime.js"),
     bundle: true,
     format: "esm",
+    // Consumers may build this package under node_modules without its tsconfig.
+    jsx: "automatic",
     target: "es2022",
     define: {
       __SITES__: JSON.stringify(sites),
